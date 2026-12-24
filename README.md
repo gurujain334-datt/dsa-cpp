@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/gurujain334-datt/DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/gurujain334-datt/DSA/tree/master/0204-count-primes) |
 | [0287-find-the-duplicate-number](https://github.com/gurujain334-datt/DSA/tree/master/0287-find-the-duplicate-number) |
+| [1480-running-sum-of-1d-array](https://github.com/gurujain334-datt/DSA/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -85,4 +86,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/gurujain334-datt/DSA/tree/master/0169-majority-element) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/gurujain334-datt/DSA/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->

@@ -1,18 +1,18 @@
 int majorityElement(int* nums, int numsSize) {
-    int candidate = nums[0];
     int count = 0;
+    int major = 0;
 
-    for (int i = 0; i < numsSize; i++) {
-        if (count == 0) {
-            candidate = nums[i];
+    for(int i=0; i<numsSize; i++) {
+        if(count == 0) {
+            major = nums[i];
         }
 
-        if (nums[i] == candidate) {
+        if(major == nums[i]) {
             count++;
-        } else {
+        }
+        else {
             count--;
         }
     }
-
-    return candidate;
+    return major;
 }

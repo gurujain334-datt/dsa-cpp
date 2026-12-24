@@ -15,12 +15,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/gurujain334-datt/DSA/tree/master/0204-count-primes) |
 | [0287-find-the-duplicate-number](https://github.com/gurujain334-datt/DSA/tree/master/0287-find-the-duplicate-number) |
 | [1480-running-sum-of-1d-array](https://github.com/gurujain334-datt/DSA/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/gurujain334-datt/DSA/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/gurujain334-datt/DSA/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/gurujain334-datt/DSA/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/gurujain334-datt/DSA/tree/master/0169-majority-element) |
+| [1512-number-of-good-pairs](https://github.com/gurujain334-datt/DSA/tree/master/1512-number-of-good-pairs) |
 ## Linked List
 |  |
 | ------- |
@@ -33,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/gurujain334-datt/DSA/tree/master/0002-add-two-numbers) |
 | [0189-rotate-array](https://github.com/gurujain334-datt/DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/gurujain334-datt/DSA/tree/master/0204-count-primes) |
+| [1512-number-of-good-pairs](https://github.com/gurujain334-datt/DSA/tree/master/1512-number-of-good-pairs) |
 ## Recursion
 |  |
 | ------- |
@@ -83,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/gurujain334-datt/DSA/tree/master/0169-majority-element) |
+| [1512-number-of-good-pairs](https://github.com/gurujain334-datt/DSA/tree/master/1512-number-of-good-pairs) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
